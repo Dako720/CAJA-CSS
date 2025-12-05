@@ -1,0 +1,111 @@
+/* -------------------------------
+   ESTILOS GENERALES
+--------------------------------*/
+html {
+  font-size: 16px; /* Tamaño base del documento (1rem = 16px) */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #e8f5e9, #e3f2fd);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* -------------------------------
+   CONTENEDOR DE LAS CAJAS
+--------------------------------*/
+.contenedor {
+  width: 80%;
+  margin: 3rem auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 2rem;
+}
+
+/* -------------------------------
+   ESTILO GENERAL DE LAS CAJAS
+--------------------------------*/
+.caja {
+  flex: 1 1 30%;
+  background-color: #ffffff;
+  border: 4px solid #4caf50;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+/* Al pasar el mouse sobre la caja */
+.caja:hover {
+  transform: scale(1.05);
+  border-color: #1b5e20;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* -------------------------------
+   DIFERENCIAS ENTRE LAS UNIDADES
+--------------------------------*/
+
+/* Caja con valores en píxeles */
+.caja-px {
+  width: 300px;
+  padding: 20px;       /* Espaciado interno fijo */
+  margin: 20px;        /* Espaciado externo fijo */
+  font-size: 16px;     /* Tamaño de fuente fijo */
+}
+
+/* Caja con valores en em */
+.caja-em {
+  width: 20em;         /* Depende del tamaño del texto del elemento */
+  padding: 2em;        /* Espacio interno relativo al texto */
+  margin: 2em;
+  font-size: 1.2em;    /* Un poco más grande */
+  border: 3px dashed #ff9800;
+  border-radius: 2em;
+  background-color: #fff3e0;
+}
+
+/* Caja con valores en rem */
+.caja-rem {
+  width: 25rem;        /* Relativo al tamaño base del HTML */
+  padding: 2rem;
+  margin: 2rem;
+  font-size: 1.1rem;
+  border: 3px dotted #2196f3;
+  border-radius: 1rem;
+  background-color: #e3f2fd;
+}
+
+/* -------------------------------
+   TEXTO Y PIE DE PÁGINA
+--------------------------------*/
+h2 {
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+p {
+  line-height: 1.6;
+  text-align: justify;
+  padding: 0 1rem;
+}
+
+footer {
+  background-color: #263238;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  border-top: 5px solid #4caf50;
+  font-size: 0.9rem;
+}
