@@ -16,6 +16,7 @@ export const API_ENDPOINTS = {
         list: "/appointments",
         create: "/appointments",
         detail: (id: string) => `/appointments/${id}`,
+        availability: "/appointments/availability",
     },
 
     payments: {
@@ -25,5 +26,10 @@ export const API_ENDPOINTS = {
 
     admin: {
         dashboard: "/admin/dashboard",
+        googleCalendar: {
+            status: "/admin/google-calendar/status",
+            callback: "/admin/integrations/google-calendar/callback",
+            connect: "/admin/integrations/google-calendar/oauth",
+        },
     },
 } as const;

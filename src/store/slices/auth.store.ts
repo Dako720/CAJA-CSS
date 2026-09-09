@@ -1,5 +1,7 @@
 import { create } from "zustand";
 
+import { storage } from "@/lib/storage";
+
 interface AuthState {
     accessToken: string | null;
     isAuthenticated: boolean;
@@ -9,20 +11,32 @@ interface AuthState {
     logout: () => void;
 }
 
+const initialToken = storage.getToken();
+
 export const useAuthStore = create<AuthState>((set) => ({
-    accessToken: null,
+    accessToken: initialToken,
 
-    isAuthenticated: false,
+    isAuthenticated: Boolean(initialToken),
 
-    setAccessToken: (token) =>
+    setAccessToken: (token) => {
+        if (token) {
+            storage.setToken(token);
+        } else {
+            storage.removeToken();
+        }
+
         set({
             accessToken: token,
             isAuthenticated: token !== null,
-        }),
+        });
+    },
 
-    logout: () =>
+    logout: () => {
+        storage.removeToken();
+
         set({
             accessToken: null,
             isAuthenticated: false,
-        }),
+        });
+    },
 }));

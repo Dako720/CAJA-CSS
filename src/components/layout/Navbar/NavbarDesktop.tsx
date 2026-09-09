@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/layout/Logo";
 import { CTA } from "@/constants/cta";
@@ -11,9 +13,14 @@ export function NavbarDesktop() {
 
             <Navigation />
 
-            <Button size="lg">
-                {CTA.bookAppointment}
-            </Button>
+            <div className="flex items-center gap-3">
+                <Button asChild variant="outline" size="lg">
+                    <Link to="/login">Ingresar</Link>
+                </Button>
+                <Button asChild size="lg">
+                    <Link to="/#contacto">{CTA.bookAppointment}</Link>
+                </Button>
+            </div>
         </div>
     );
 }

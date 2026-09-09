@@ -5,22 +5,22 @@ export const NAVIGATION = [
     },
     {
         label: "Sobre mí",
-        href: "#about",
+        href: "/#sobre-mi",
     },
     {
         label: "Servicios",
-        href: "#services",
+        href: "/#servicios",
     },
     {
         label: "Proceso",
-        href: "#process",
+        href: "/#proceso",
     },
     {
-        label: "Testimonios",
-        href: "#testimonials",
+        label: "Recursos",
+        href: "/#recursos",
     },
     {
         label: "Contacto",
-        href: "#contact",
+        href: "/#contacto",
     },
 ] as const;
